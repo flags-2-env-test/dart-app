@@ -1,0 +1,14 @@
+name: demo
+description: Dart consumer of oresoftware/flags-2-env.
+publish_to: none
+version: 0.1.0
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  # pub offers no environment-variable path override, so the zed-sourced
+  # dependency has to appear here as an explicit path into [install].dir. This
+  # is the one adapter that cannot be made zero-touch.
+  flags2env:
+    path: .vendor/.zed/oresoftware/flags-2-env/clients/dart

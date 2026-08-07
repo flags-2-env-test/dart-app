@@ -1,0 +1,4 @@
+.zed/
+.zpkg.lock
+.dart_tool/
+pubspec.lock
